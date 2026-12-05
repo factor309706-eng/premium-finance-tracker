@@ -1,24 +1,17 @@
-# Premium Finance Tracker
+PREMIUM FINANCE TRACKER — 5D DESIGN
+===================================
+This update redesigns the existing app with a dimensional premium banking interface:
+- Layered glass-like dashboard panels and depth shadows
+- 3D ATM-style wallet cards with metallic chip details
+- Animated card reflections and dashboard entrance motion
+- Pointer tilt on desktop and touch press feedback on mobile
+- Responsive mobile layout
 
-Mobile-first PWA built with HTML/CSS/JavaScript and Supabase.
+IMPORTANT:
+- Existing Supabase URL, publishable key, data model, and app logic are preserved.
+- No database migration is required for this visual update.
+- This app records balances; it does not move real funds between banks or e-wallets.
 
-## Deploy to Netlify
-1. Extract this ZIP.
-2. In Netlify, choose **Add new site** → **Deploy manually**.
-3. Upload the extracted folder (or drag the folder contents into the deploy area).
-4. Open the deployed site and register an account.
-
-## Supabase connection
-The project URL and Supabase publishable key are configured in `index.html`. The publishable key is intended for browser use; never put a secret/service_role key in frontend code.
-
-## Important
-- All amounts are PHP (₱).
-- The app records transactions; it does not transfer real money between banks or e-wallets.
-- Supabase Row Level Security must remain enabled.
-- Registration may require email confirmation depending on Supabase Auth settings.
-- The automatic savings percentage is a planning rule only; it does not move funds automatically.
-- For best real-time sync, confirm the seven tables are included in the `supabase_realtime` publication.
-
-## Database assumptions
-This frontend expects the tables/views and RPC created in the setup steps:
-`profiles`, `wallets`, `transactions`, `transfers`, `savings_goals`, `savings_history`, `auto_savings_rules`, `wallet_balances`, `dashboard_summary`, and `manage_savings_goal`.
+DEPLOY:
+Replace the existing index.html, manifest.json, sw.js, and netlify.toml with these files.
+For GitHub Pages, keep all files in the repository root and wait for Pages deployment to finish.
