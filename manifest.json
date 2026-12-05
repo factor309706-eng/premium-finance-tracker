@@ -1,0 +1,9 @@
+{
+  "name": "Premium Finance Tracker",
+  "short_name": "Finance Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101d35",
+  "description": "Personal finance tracker for PHP wallets, income, expenses and savings."
+}
